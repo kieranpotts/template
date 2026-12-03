@@ -1,5 +1,7 @@
 # Repository template
 
+<!-- Agents MUST read `./AGENTS.md`. This document is primarily for humans. -->
+
 **A template for new code repositories.**
 
 The root-level `README` provides usage instructions for end users.
