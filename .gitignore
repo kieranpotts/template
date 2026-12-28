@@ -21,6 +21,9 @@ node_modules/*
 # Logs.
 *.log
 
+# Temporary files.
+tmp/*
+
 # Test coverage.
 coverage/*
 

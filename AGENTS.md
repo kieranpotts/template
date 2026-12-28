@@ -132,6 +132,9 @@ the following programs are installed in your shell environment.
 
 ## Rules
 
+- Agents SHOULD use `tmp/` at the repository root as their scratchpad. Create
+  the directory as needed. Git ignores its contents.
+
 - The root [`README`](./README.md) is for _users_ of the project. It covers
   requirements, installation, and usage. Material for developers and
   maintainers MUST NOT be included here. That belongs in
