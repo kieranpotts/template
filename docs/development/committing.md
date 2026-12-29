@@ -35,15 +35,13 @@ Two distinctions are easy to get wrong:
 
 ## Commit message format
 
-A commit message consists of a header, an optional body, and optional footers.
-Each block is separated by a single empty line.
+A commit message consists of a header and an optional body, separated by a
+single empty line.
 
 ```txt
-<type>: <description> - <flag>
+<type>: <description>[ - <flag>]
 
 [<body>]
-
-[<footers>]
 ```
 
 Write commit messages in American English, using US-ASCII characters only.
@@ -53,7 +51,9 @@ Write commit messages in American English, using US-ASCII characters only.
 The header — the subject line — is the only REQUIRED part. It consists of the
 commit type and a description, separated by a colon and exactly one space.
 
-- Write the description in lowercase, with no terminating period.
+- Write the description in lowercase, with no terminating period. Besides
+  letters, digits, and spaces, use only this punctuation:
+  `` ` ' " - . , : ; / ( ) # + * _ & % = < > @ ``.
 
 - Use the imperative mood, present tense: "remove", not "removed" or "removes".
   The description should complete the sentence, "If applied, this commit will
@@ -67,7 +67,7 @@ commit type and a description, separated by a colon and exactly one space.
   where possible. It MUST NOT exceed 72. Only automated `merge` and `revert`
   headers are exempt.
 
-- Do not put issue numbers in the header. They belong in the footers.
+- Do not put issue numbers in the header. They belong in the body.
 
 The point of these rules is that `git log --oneline` reads as a coherent
 high-level narrative of the project.
@@ -131,23 +131,19 @@ incoming responses other than from latest request.
 Remove timeouts which were previously used to mitigate the racing
 issue but which are now obsolete.
 
-Refs: #123
+Closes #123.
 ```
+
+Cross-reference the issues and pull requests relevant to the change in a
+sentence at the end of the body. Write "Closes #123." to have the issue closed
+automatically when the commit lands on the default branch, or "See #456." to
+reference it without closing it.
 
 ### Footers
 
-Footers are a block of key-value pairs, separated from what precedes them by a
-single blank line, one pair per line, in the form `<key>: <value>`. Keys are
-case-insensitive; by convention only the first word is capitalized.
-
-Cross-reference the issues and pull requests relevant to the change. Use
-`Closes` to have the referenced issue closed automatically when the commit
-lands on the default branch, or `Refs` to reference it without closing it.
-
-```txt
-Closes: #123
-Refs: #456
-```
+Commit messages MUST NOT have footers, also known as trailers, eg.
+`Closes: #123` or `Co-Authored-By: …`. Only `merge` and `revert` commits are
+exempt.
 
 ## Validation
 
@@ -159,6 +155,16 @@ Commit messages are validated in two places:
 - In CI, by the `validate-commit-messages` workflow, which checks every commit
   added by a push, on every branch.
 
-Both check the header against the `<type>: <description>` format and the list
-of permitted revision types. Neither checks the body, the footers, the line
-lengths, or the mood of the description. Those remain a matter of discipline.
+Both run the same checks. They reject a message if:
+
+- The header does not match the format above, or uses an unknown type or flag.
+- The description has characters that are not permitted, or ends with a period.
+- The header is longer than 72 characters. Above 50, they print a warning.
+- There is no blank line between the header and the body.
+- There are footers.
+
+For `merge` and `revert` commits, only the type and the first character of the
+description are checked.
+
+Neither checks the mood of the description, or the content and line lengths of
+the body. Those remain a matter of discipline.
