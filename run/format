@@ -7,10 +7,8 @@
 # format command for this project's toolchain, e.g. `prettier --write .`,
 # `ruff format`, or `gofmt -w .`.
 #
-# If it also hard-wraps Markdown prose, choose a formatter that never breaks a
-# line inside a link, code span, or emphasis. `rumdl fmt` with MD013 `reflow`
-# enabled keeps all three whole. Prettier (`proseWrap: always`) and mdformat
-# (`--wrap`) both break lines inside emphasis.
+# Leave Markdown out of it. The `rumdl-fmt` pre-commit hook formats that, using
+# the rules in `.rumdl.toml`.
 #
 
 # Exit immediately on error (-e), treat unset variables as errors (-u), and

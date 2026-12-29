@@ -29,4 +29,8 @@ against the conventions documented in [committing](./committing.md). The same
 checks run in CI, via the `validate-commit-messages` workflow, so the hook is a
 fast local preview of a gate that is enforced on push.
 
+The `rumdl-fmt` hook formats the Markdown files in a commit, using the rules in
+`.rumdl.toml`. If it changes a file, the commit stops. Stage the changes and
+commit again.
+
 See the [pre-commit documentation](https://pre-commit.com) for more details.
