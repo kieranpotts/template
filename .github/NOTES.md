@@ -7,21 +7,21 @@ PR and issue templates are automatically inherited from `kieranpotts/.github`.
 
 The following are configured per-repository:
 
-- **[CODEOWNERS](./CODEOWNERS)** \
+- [**CODEOWNERS**](./CODEOWNERS) —
   Reviewers automatically requested for pull requests, by file path.
 
-- **[dependabot.yml](./dependabot.yml)** \
+- [**dependabot.yml**](./dependabot.yml) —
   Automated dependency updates. Must be named `dependabot.yml` — GitHub does
   not recognize the `.yaml` spelling used by the workflow files.
 
-- **[DISCUSSION_TEMPLATE/](./DISCUSSION_TEMPLATE/)** \
+- [**DISCUSSION_TEMPLATE/**](./DISCUSSION_TEMPLATE/) —
   Forms for new discussion threads.
 
-- **[settings.yml](./settings.yml)** \
+- [**settings.yml**](./settings.yml) —
   Repository configuration, applied by the `apply-settings` workflow on
   push to the default branch.
 
-- **[workflows/](./workflows/)** \
+- [**workflows/**](./workflows/) —
   GitHub Actions workflows.
 
 Third-party actions are pinned to a commit SHA, with the corresponding version

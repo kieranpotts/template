@@ -5,7 +5,7 @@ rules, and the constraints within which the system must operate.
 
 There are two parts:
 
-- **[The specification](./SPECIFICATION.md)** is living documentation describing
+- [**The specification**](./SPECIFICATION.md) is living documentation describing
   what the production system does at the current checked out revision. It is
   updated in place, and merged to the main trunk at the same time as the code it
   specifies, so it never drifts from reality.

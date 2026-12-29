@@ -11,16 +11,15 @@ altogether — SHOULD still be listed, so that this file is a complete index.
 The entries below are illustrative. Replace them with the skills this project
 actually provides.
 
-- **[release/SKILL.md](./release/SKILL.md)** \
-  Checklist for cutting a release.
+- [**release/SKILL.md**](./release/SKILL.md) — Checklist for cutting a release.
 
-- **[migration/SKILL.md](./migration/SKILL.md)** \
-  Guidance for writing database migrations.
+- [**migration/SKILL.md**](./migration/SKILL.md) — Guidance for writing database
+  migrations.
 
-- **[code-review/SKILL.md](../../tools/skills/code-review/SKILL.md)** \
+- [**code-review/SKILL.md**](../../tools/skills/code-review/SKILL.md) —
   Generic code review checklist, shared by every package in this mono-repo.
 
-- **<https://example.com/standards/api-design/blob/main/SKILL.md>** \
+- **<https://example.com/standards/api-design/blob/main/SKILL.md>** —
   API design conventions, maintained outside this repository.
 
 ## Compatibility

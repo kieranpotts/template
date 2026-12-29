@@ -1,9 +1,9 @@
 # ADR title, eg. "Event sourcing for the audit log"
 
-- Authors: Your Name [@your-github-handle], ...
-- Created: YYYY-MM-DD
-- Decision date: YYYY-MM-DD
-- PR: #...
+- **Authors** — Your Name [@your-github-handle], ...
+- **Created** — YYYY-MM-DD
+- **Decision date** — YYYY-MM-DD
+- **PR** — #...
 
 ## Status
 

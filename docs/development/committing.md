@@ -26,11 +26,11 @@ types, which is written as the prefix of the commit message header.
 
 Two distinctions are easy to get wrong:
 
-- **`quality` vs. `refactor`.** Quality revisions improve external, dynamic
+- **`quality` vs. `refactor`** — Quality revisions improve external, dynamic
   qualities that users can observe or measure. Refactors improve internal,
   static qualities that only developers see.
 
-- **`style` vs. `refactor`.** A style commit changes only how the code looks.
+- **`style` vs. `refactor`** — A style commit changes only how the code looks.
   A refactor changes how it is structured.
 
 ## Commit message format

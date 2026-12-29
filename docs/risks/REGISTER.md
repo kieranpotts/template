@@ -11,31 +11,31 @@ system's actual security posture.
 
 ## Fields
 
-- **Ref:** Unique reference number, eg. `TA1`. Prefix by source where useful,
+- **Ref** — Unique reference number, eg. `TA1`. Prefix by source where useful,
   eg. `TA` = threat assessment, `AS` = AppSec.
 
-- **Risk:** Short, descriptive, unique name. Must say what is impacted.
+- **Risk** — Short, descriptive, unique name. Must say what is impacted.
 
-- **Type:** Threat classification, using a consistent framework (STRIDE,
+- **Type** — Threat classification, using a consistent framework (STRIDE,
   LINDDUN, OWASP, etc.).
 
-- **Details:** Where and how the threat occurs. Be specific.
+- **Details** — Where and how the threat occurs. Be specific.
 
-- **Probability:** PROBABLE | LIKELY | POSSIBLE | UNLIKELY | RARE
+- **Probability** — PROBABLE | LIKELY | POSSIBLE | UNLIKELY | RARE
 
-- **Impact:** CATASTROPHIC | CRITICAL | SEVERE | MARGINAL | NEGLIGIBLE
+- **Impact** — CATASTROPHIC | CRITICAL | SEVERE | MARGINAL | NEGLIGIBLE
 
-- **Severity:** CRITICAL | HIGH | MEDIUM | LOW — combined probability × impact.
+- **Severity** — CRITICAL | HIGH | MEDIUM | LOW — combined probability × impact.
 
-- **Mitigation:** The mitigation steps, or an explicit decision to accept the
+- **Mitigation** — The mitigation steps, or an explicit decision to accept the
   risk. Link out to the issue or pull request tracking the work.
 
-- **Status:** PENDING | IN PROGRESS | COMPLETED
+- **Status** — PENDING | IN PROGRESS | COMPLETED
 
-- **Residual risk:** CRITICAL | HIGH | MEDIUM | LOW — what remains after
+- **Residual risk** — CRITICAL | HIGH | MEDIUM | LOW — what remains after
   mitigation.
 
-- **Reviewed:** Date the risk was last reviewed (`YYYY-MM-DD`).
+- **Reviewed** — Date the risk was last reviewed (`YYYY-MM-DD`).
 
 ## Register
 

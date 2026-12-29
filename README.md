@@ -9,7 +9,7 @@ The root-level `README` provides usage instructions for end users.
 ## ☑️ Requirements
 
 What must be installed, and what versions are supported, before the project can
-be used.
+be used?
 
 Keep this to the runtime requirements. Tooling needed for development and
 maintenance of the project goes in the contributing guidelines.

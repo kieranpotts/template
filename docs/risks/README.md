@@ -6,12 +6,12 @@ in the first place.
 
 There are two parts, answering different questions:
 
-- **[The risk register.](./REGISTER.md)** This is the single source-of-truth
+- [**The risk register**](./REGISTER.md) — This is the single source-of-truth
   for where each tracked risk stands _right now_: its rating, its mitigation,
   and the status of that mitigation. This is living documentation, which means
   entries in the register are edited in place.
 
-- **Threat modeling workshop reports.** This is an immutable, append-only
+- **Threat modeling workshop reports** — This is an immutable, append-only
   archive. Each report captures what was found in one workshop: the system
   context assessed, the frameworks applied (eg. STRIDE), and the threats
   identified.

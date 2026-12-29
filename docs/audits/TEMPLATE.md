@@ -1,9 +1,9 @@
 # Audit title, eg. "Payment module architecture review"
 
-- **Auditors:** Your Name [@your-github-handle], ...
-- **Audit date:** YYYY-MM-DD
-- **Audit PR:** #...
-- **Scope:** The revision examined, eg. `@<commit>`, and the parts of the
+- **Auditors** — Your Name [@your-github-handle], ...
+- **Audit date** — YYYY-MM-DD
+- **Audit PR** — #...
+- **Scope** — The revision examined, eg. `@<commit>`, and the parts of the
   codebase covered
 
 ## Summary
@@ -32,20 +32,20 @@ why it matters. Order by priority.
 
 ### F01 — Short title
 
-- **Type:** Shallow abstraction | Tangled dependency | Single-caller wrapper |
+- **Type** — Shallow abstraction | Tangled dependency | Single-caller wrapper |
   Duplication | Leaky boundary | Inverted dependency | Misnamed abstraction |
   ...
-- **Priority:** HIGH | MEDIUM | LOW
-- **Location:** The module or path where it lives.
+- **Priority** — HIGH | MEDIUM | LOW
+- **Location** — The module or path where it lives.
 
 What the problem is — describe the structure that exists. Why it matters — the
 cost it imposes on changeability, coupling, or comprehension.
 
 ### F02 — Short title
 
-- **Type:** ...
-- **Priority:** ...
-- **Location:** ...
+- **Type** — ...
+- **Priority** — ...
+- **Location** — ...
 
 ...
 

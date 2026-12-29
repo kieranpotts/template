@@ -1,6 +1,6 @@
 # View name, eg. "Logical view"
 
-- Last updated: YYYY-MM-DD
+- **Last updated** — YYYY-MM-DD
 
 ## Purpose
 
@@ -32,11 +32,9 @@ element named in the prose MUST appear in the diagram.
 One short entry per element in the view: what it is, and what it is
 responsible for.
 
-- **Element name** \
-  Its responsibility, in one or two sentences.
+- **Element name** — Its responsibility, in one or two sentences.
 
-- **Element name** \
-  Its responsibility, in one or two sentences.
+- **Element name** — Its responsibility, in one or two sentences.
 
 ## Notes
 

@@ -1,10 +1,10 @@
 # PRD title, eg. "Self-service refunds"
 
-- Authors: Your Name [@your-github-handle], ...
-- Created: YYYY-MM-DD
-- Last updated: YYYY-MM-DD
-- Decision date: YYYY-MM-DD
-- PR: #...
+- **Authors** — Your Name [@your-github-handle], ...
+- **Created** — YYYY-MM-DD
+- **Last updated** — YYYY-MM-DD
+- **Decision date** — YYYY-MM-DD
+- **PR** — #...
 
 ## Status
 

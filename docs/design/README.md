@@ -24,26 +24,22 @@ form an abstraction ladder, with the most abstract first, and a reader can stop
 at whatever altitude answers their question. The remaining two cut across the
 ladder rather than sitting on a rung.
 
-- **`conceptual/`** \
-  The whole system at-a-glance: major parts, system landscape, the shape of
-  the whole.
+- **`conceptual/`** — The whole system at-a-glance: major parts, system
+  landscape, the shape of the whole.
 
-- **`logical/`** \
-  The composition of the system: functional components, responsibilities,
-  relationships.
+- **`logical/`** — The composition of the system: functional components,
+  responsibilities, relationships.
 
-- **`process/`** \
-  How the system runs: processes, services, concurrency, communication.
+- **`process/`** — How the system runs: processes, services, concurrency,
+  communication.
 
-- **`physical/`** \
-  Where the system lives: hosts, networks, environments, deployment topology.
+- **`physical/`** — Where the system lives: hosts, networks, environments,
+  deployment topology.
 
-- **`scenarios/`** \
-  Key end-to-end flows, cutting through the other views.
+- **`scenarios/`** — Key end-to-end flows, cutting through the other views.
 
-- **`concepts/`** \
-  Crosscutting concerns — domain model, security, persistence, error handling,
-  observability — applied system-wide.
+- **`concepts/`** — Crosscutting concerns — domain model, security, persistence,
+  error handling, observability — applied system-wide.
 
 A [`glossary.md`](./glossary.md) alongside them defines the architecture- and
 domain-specific terms used across the views.

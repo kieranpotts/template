@@ -13,9 +13,9 @@ it cannot change repository settings.
 1.  Create a fine-grained personal access token in a GitHub account associated
     with a code owner of this repository. Set the following scopes:
 
-    - **Administration**: write
+    - **Administration** — write
 
-    - **Contents**: read
+    - **Contents** — read
 
     - Write access to whichever sections are defined in `settings.yml`, eg.
       **Issues** (for labels, milestones), **Environments**, **Pages**,
