@@ -3,12 +3,15 @@
 #
 # Formats the source files, in place.
 #
-# This is a placeholder. Replace the body of this script with the real
-# format command for this project's toolchain, e.g. `prettier --write .`,
-# `ruff format`, or `gofmt -w .`.
+# Usage:
+#   run/format [<file>...]
 #
-# Leave Markdown out of it. The `rumdl-fmt` pre-commit hook formats that, using
-# the rules in `.rumdl.toml`.
+# With no arguments, format every file that Git tracks. File paths are relative
+# to the project root. This formats Markdown only, via the `rumdl-fmt` pre-commit
+# hook. The rules are in `.rumdl.toml`.
+#
+# To format other languages too, add the commands for this project's toolchain,
+# e.g. `prettier --write .`, `ruff format`, or `gofmt -w .`.
 #
 
 # Exit immediately on error (-e), treat unset variables as errors (-u), and
@@ -20,5 +23,18 @@ set -euo pipefail
 # from.
 cd "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/.."
 
-echo "run/format: not yet implemented" >&2
-exit 1
+if ! command -v pre-commit >/dev/null 2>&1; then
+  echo "run/format: install pre-commit first: pipx install pre-commit" >&2
+  exit 1
+fi
+
+if (( $# > 0 )); then
+  scope=(--files "$@")
+else
+  scope=(--all-files)
+fi
+
+# The hook reports a failure if it changes a file. Format quietly first, then run
+# it again to report the result. Only a real problem fails the second run.
+pre-commit run rumdl-fmt "${scope[@]}" >/dev/null 2>&1 || true
+pre-commit run rumdl-fmt "${scope[@]}"
