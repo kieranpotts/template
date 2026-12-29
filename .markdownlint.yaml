@@ -1,0 +1,69 @@
+#
+# Markdown linting rules, for markdownlint and compatible tools.
+#
+# Rules that aren't listed here keep their default settings. The configuration
+# follows TS-27: Markdown (https://kieranpotts.com/standards/027).
+#
+# See https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md
+#
+# Run against all files:
+#   npx markdownlint-cli2 "**/*.md"
+#
+
+default: true
+
+# Increase heading levels one step at a time.
+MD001: true
+
+# Use ATX headings (`#`), never setext underlines.
+MD003:
+  style: atx
+
+# Use hyphens for bullets.
+MD004:
+  style: dash
+
+# Wrap prose at 80 columns. A line may run over where it has no whitespace
+# beyond the limit, such as one that ends with a long URL.
+MD013:
+  line_length: 80
+  code_blocks: false
+  headings: false
+  tables: false
+
+# Give each heading unique text.
+MD024: true
+
+# Use a single level 1 heading, as the document title.
+MD025: true
+
+# Allow adjacent callouts, which are separate blockquotes.
+MD028: false
+
+# Allow two spaces after the number in ordered lists. This rule can't tell
+# complex items, which take two spaces, from simple ones, which take one.
+MD030: false
+
+# Allow a list directly beneath a bold label, as in `CHANGELOG.md`.
+MD032: false
+MD036: false
+
+# Give every fenced code block a language, `plaintext` where none applies.
+MD040: true
+
+# Allow files that have no title, such as `CLAUDE.md`.
+MD041: false
+
+# Use underscores for italics, asterisks for bold.
+MD049:
+  style: underscore
+MD050:
+  style: asterisk
+
+# Start and end every table row with a pipe, with a consistent cell count.
+MD055:
+  style: leading_and_trailing
+MD056: true
+
+# Allow table columns that aren't padded to equal widths.
+MD060: false

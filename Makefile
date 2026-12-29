@@ -5,13 +5,14 @@
 # See: docs > development > tools.
 #
 
-.PHONY: install build test lint version clean help
+.PHONY: install build test format lint version clean help
 
 help:
 	@echo "Available targets:"
 	@echo "  install  - Install project dependencies"
 	@echo "  build    - Build production-grade artifacts"
 	@echo "  test     - Run the automated test suite"
+	@echo "  format   - Format the source files"
 	@echo "  lint     - Run the linter"
 	@echo "  version  - Tag a release point"
 	@echo "  clean    - Remove build output and caches"
@@ -25,6 +26,9 @@ build:
 
 test:
 	./run/test
+
+format:
+	./run/format
 
 lint:
 	./run/lint

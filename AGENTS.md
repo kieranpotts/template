@@ -96,6 +96,8 @@ The following commands are available to automate development lifecycle steps.
 
 - **`make build`** — Build production-grade artifacts.
 
+- **`make format`** — Format the source files, in place.
+
 - **`make lint`** — Run the linter.
 
 - **`make test`** — Run the automated test suite.
@@ -139,6 +141,8 @@ the following programs are installed in your shell environment.
   requirements, installation, and usage. Material for developers and
   maintainers MUST NOT be included here. That belongs in
   [`CONTRIBUTING.md`](./CONTRIBUTING.md).
+
+- Agents MUST run `make format` before committing changes.
 
 - MUST NOT do this.
 
