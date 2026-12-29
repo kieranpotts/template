@@ -5,6 +5,10 @@
 - Last updated: YYYY-MM-DD
 - Proposal PR: #...
 - Type: BEHAVIOR | QUALITY | EPIC
+- Origin: [PRD](../../ideas/...)
+
+<!-- Link Origin to the accepted product requirements document (PRD) that this
+proposal came from. If there isn't one, remove the field. -->
 
 ## Status
 

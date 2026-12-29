@@ -16,6 +16,10 @@ documentation — requirements, installation, and usage — is in the root-level
 - [**🛠️ Development tools and methods**](./docs/development/) \
   How to set up a local working environment, and the day-to-day workflow.
 
+- [**💡 Product ideas**](./docs/ideas/) \
+  Product requirements documents (PRDs) that pitch what to build next, and why,
+  including those that were rejected.
+
 - [**📋 Requirements specification**](./docs/specs/) \
   Captures what the system does today, plus proposals being discussed to change
   the requirements.

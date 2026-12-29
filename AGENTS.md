@@ -71,6 +71,9 @@ project depends on.
 
 ## Documentation
 
+- **Product requirements documents (PRDs)** — `docs/ideas/` (mono-repo) |
+  <https://github.com/kieranpotts/ideas> (multi-repo)
+
 - **Software requirements specification (SRS)** — `docs/specs/` (mono-repo) |
   <https://github.com/kieranpotts/specs> (multi-repo)
 
