@@ -64,29 +64,30 @@ project depends on.
 
 - **`run/`** — Dev tools (Bash scripts).
 
-- **`docs/`** — Developer/maintainer docs, including architectural decision records.
+- **`docs/`** — Developer/maintainer docs, including architectural decision
+  records.
 
 - **`.agents/skills/`** — On-demand context for agents.
 
 ## Documentation
 
-- **Software requirements specification (SRS)** —
-  `docs/specs/` (mono-repo) | <https://github.com/kieranpotts/specs> (multi-repo)
+- **Software requirements specification (SRS)** — `docs/specs/` (mono-repo) |
+  <https://github.com/kieranpotts/specs> (multi-repo)
 
-- **Design docs** —
-  `docs/design/` (mono-repo) | <https://github.com/kieranpotts/design> (multi-repo)
+- **Design docs** — `docs/design/` (mono-repo) |
+  <https://github.com/kieranpotts/design> (multi-repo)
 
-- **Delivery plans** —
-  `docs/plans/` (mono-repo) | <https://github.com/kieranpotts/plans> (multi-repo)
+- **Delivery plans** — `docs/plans/` (mono-repo) |
+  <https://github.com/kieranpotts/plans> (multi-repo)
 
-- **Architecture decision records (ADRs)** —
-  `docs/decisions/` (mono-repo) | <https://github.com/kieranpotts/rfc> (multi-repo)
+- **Architecture decision records (ADRs)** — `docs/decisions/` (mono-repo) |
+  <https://github.com/kieranpotts/rfc> (multi-repo)
 
-- **Architecture audit reports** —
-  `docs/audits/` (mono-repo) | <https://github.com/kieranpotts/audits> (multi-repo)
+- **Architecture audit reports** — `docs/audits/` (mono-repo) |
+  <https://github.com/kieranpotts/audits> (multi-repo)
 
-- **Risk register** —
-  `docs/risks/` (mono-repo) | <https://github.com/kieranpotts/risks> (multi-repo)
+- **Risk register** — `docs/risks/` (mono-repo) |
+  <https://github.com/kieranpotts/risks> (multi-repo)
 
 ## Tools
 

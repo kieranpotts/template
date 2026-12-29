@@ -6,8 +6,8 @@ right now.
 
 Rows are updated in place as mitigations are applied, risks are reassessed, and
 scheduled reviews are performed. A row is merged to the main trunk alongside the
-change it describes, so the register never overstates or understates the system's
-actual security posture.
+change it describes, so the register never overstates or understates the
+system's actual security posture.
 
 ## Fields
 

@@ -15,7 +15,8 @@ is based on <https://keepachangelog.com/en/1.1.0/>. -->
 **Changed**
 - Cut p95 latency on the search endpoint from 800ms to 150ms by adding a
   database index on `orders.customer_id`.
-- Replace the bundled date picker with the browser's native `<input type="date">`.
+- Replace the bundled date picker with the browser's native
+  `<input type="date">`.
 
 **Deprecated**
 - Deprecate the `/v1/users` endpoint in favor of `/v2/users`. `/v1/users`
@@ -30,4 +31,5 @@ is based on <https://keepachangelog.com/en/1.1.0/>. -->
 
 **Security**
 - Bump `lodash` from 4.17.15 to 4.17.21 to patch a prototype pollution
-  vulnerability ([CVE-2020-8203](https://nvd.nist.gov/vuln/detail/CVE-2020-8203)).
+  vulnerability
+  ([CVE-2020-8203](https://nvd.nist.gov/vuln/detail/CVE-2020-8203)).
