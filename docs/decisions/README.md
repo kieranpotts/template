@@ -10,7 +10,7 @@ decisions — _what_ the system should do — belong under [`specs/`](../specs/)
 
 One file per decision, numbered in the order the decisions were made.
 
-```
+```plaintext
 decisions/
 ├── TEMPLATE.md         # The starting point for a new record.
 └── 0001-<slug>/        # One decision.
@@ -22,7 +22,7 @@ An ADR's index number is unique and permanent.
 
 ## Lifecycle
 
-```
+```plaintext
 PROPOSED ──> ACCEPTED ──> SUPERSEDED
     │
     └──────> REJECTED

@@ -22,7 +22,7 @@ in the [design docs](../design/) with the rationale recorded in the
 
 One directory per proposal:
 
-```
+```plaintext
 specs/
 ├── SPECIFICATION.md  # The living specification. Updated in place.
 ├── TEMPLATE.md       # The starting point for a new proposal.
@@ -35,7 +35,7 @@ The slug is the proposal's permanent identity.
 
 ## Lifecycle
 
-```
+```plaintext
 DRAFT ──> PROPOSED ──> ACCEPTED ──> RELEASED ──> SUPERSEDED
               │
               └──────> REJECTED

@@ -3,7 +3,7 @@
 The tooling needed to develop the project, over and above the runtime
 requirements listed in the the project's root-level `README`.
 
-# Pre-commit hooks
+## Pre-commit hooks
 
 It is RECOMMENDED to install the [pre-commit](https://pre-commit.com) framework
 to enable local validation hooks before committing. You need only to run the

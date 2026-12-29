@@ -23,7 +23,7 @@ exposure.
 
 ## Structure
 
-```
+```plaintext
 risks/
 ├── REGISTER.md         # The living register of tracked risks.
 ├── TEMPLATE.md         # The starting point for a new workshop report.

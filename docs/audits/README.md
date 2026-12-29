@@ -20,7 +20,7 @@ threat modeling workshops and their mitigations tracked via the
 
 One directory per audit, dated by when the system was examined.
 
-```
+```plaintext
 audits/
 ├── TEMPLATE.md         # The starting point for a new audit report.
 └── YYYY-MM-DD-<slug>/  # One report.

@@ -16,7 +16,7 @@ actually provides.
 - **[migration/SKILL.md](./migration/SKILL.md)** \
   Guidance for writing database migrations.
 
-- **[../../tools/skills/code-review/SKILL.md](../../tools/skills/code-review/SKILL.md)** \
+- **[code-review/SKILL.md](../../tools/skills/code-review/SKILL.md)** \
   Generic code review checklist, shared by every package in this mono-repo.
 
 - **<https://example.com/standards/api-design/blob/main/SKILL.md>** \
@@ -84,7 +84,7 @@ Two caveats:
 
 2. Git records symlinks as mode `120000` blobs, but a Windows client checks
     them out as plain text files containing the link target unless
-    `core.symlinks` is enabled *and* the user has Developer Mode enabled or is
+    `core.symlinks` is enabled _and_ the user has Developer Mode enabled or is
     running an elevated shell. Contributors working on Windows without those
     prerequisites MUST either satisfy them or replace `.claude/skills` with a
     copy of `.agents/skills`, kept in sync manually.

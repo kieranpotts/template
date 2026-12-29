@@ -13,7 +13,7 @@ value is the decomposition and the sequencing.
 
 One directory per plan:
 
-```
+```plaintext
 plans/
 ├── TEMPLATE.md       # The starting point for a new plan.
 └── <slug>/           # One plan.
@@ -25,7 +25,7 @@ The slug is the plan's permanent identity.
 
 ## Lifecycle
 
-```
+```plaintext
 DRAFT ──> PLANNED ──> IN PROGRESS ──> DONE
             │             │
             └─────────────┴────────> ABANDONED
