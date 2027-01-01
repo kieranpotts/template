@@ -71,6 +71,10 @@ project depends on.
 
 ## Documentation
 
+- **Development tools and methods** — `docs/development/`
+
+- **Style guide** — `docs/style/`
+
 - **Product requirements documents (PRDs)** — `docs/ideas/` (mono-repo) |
   <https://github.com/kieranpotts/ideas> (multi-repo)
 
@@ -145,6 +149,10 @@ the following programs are installed in your shell environment.
   requirements, installation, and usage. Material for developers and
   maintainers MUST NOT be included here. That belongs in
   [`CONTRIBUTING.md`](./CONTRIBUTING.md).
+
+- Agents MUST read the [style guide](./docs/style/README.md) before writing or
+  reviewing code. It takes precedence over the technical standards listed under
+  [References](#references).
 
 - Agents MUST run `make format` before committing changes.
 

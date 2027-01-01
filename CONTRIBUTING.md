@@ -4,7 +4,7 @@
 
 Documentation for developers and maintainers of this project. User-facing
 documentation — requirements, installation, and usage — is in the root-level
-[`README`](../README.md)
+[`README`](./README.md)
 
 > [!NOTE]
 > Sorry, this project is not open for external contributions at this time. These
@@ -15,6 +15,9 @@ documentation — requirements, installation, and usage — is in the root-level
 
 - [**🛠️ Development tools and methods**](./docs/development/) — How to set up a
   local working environment, and the day-to-day workflow.
+
+- [**🎨 Style guide**](./docs/style/) — Coding conventions and other style rules
+  that are unique to this project.
 
 - [**💡 Product ideas**](./docs/ideas/) — Product requirements documents (PRDs)
   that pitch what to build next, and why, including those that were rejected.
