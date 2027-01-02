@@ -32,6 +32,9 @@ documentation — requirements, installation, and usage — is in the root-level
 - [**🗺️ Delivery plans**](./docs/plans/) — Roadmaps, milestones, and the
   decomposition of work into independently shippable increments.
 
+- [**🔬 Research reports**](./docs/research/) — Cited answers to questions that
+  were blocking a decision, based on evidence from outside the project.
+
 - [**📜 Architecture decision records**](./docs/decisions/) — An historical
   archive of key design and technical decisions, plus active proposals and their
   discussion threads.

@@ -87,6 +87,9 @@ project depends on.
 - **Delivery plans** — `docs/plans/` (mono-repo) |
   <https://github.com/kieranpotts/plans> (multi-repo)
 
+- **Research reports** — `docs/research/` (mono-repo) |
+  <https://github.com/kieranpotts/research> (multi-repo)
+
 - **Architecture decision records (ADRs)** — `docs/decisions/` (mono-repo) |
   <https://github.com/kieranpotts/rfc> (multi-repo)
 

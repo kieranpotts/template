@@ -6,6 +6,9 @@ made about this project, including ideas that were ultimately rejected.
 An ADR covers a technical decision — _how_ the system is built. Product
 decisions — _what_ the system should do — belong under [`specs/`](../specs/).
 
+Evidence gathered to inform a decision, such as how a library behaves, belongs
+in a [research report](../research/). Link to it from the ADR.
+
 ## Structure
 
 One file per decision, numbered in the order the decisions were made.
